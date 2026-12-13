@@ -2,9 +2,9 @@
 
 A real-time video call with a custom AI avatar, built on the open-weights [AVTR‑1](https://github.com/avaturn-live/avtr-1) model and developed with GPT-6.3 Astra as an automated critic. The idea came from the real-time avatars of [Nuance Labs](https://app.nuancelabs.ai).
 
-[![An unedited call with Lena](media/lena-demo.jpg)](media/lena-demo.mp4)
+https://github.com/user-attachments/assets/827e1e8e-59a8-43db-8df3-f9b6a1d66043
 
-*An unedited call with Lena (81 s, with sound). The caller's voice is synthetic. Lena's replies, voice and face are generated live, her face on one NVIDIA L40S on Modal.*
+*An unedited call with Lena (81 s, with sound; full quality in [`media/lena-demo.mp4`](media/lena-demo.mp4)). The caller's voice is synthetic. Lena's replies, voice and face are generated live, her face on one NVIDIA L40S on Modal.*
 
 ## How it was built: an AI critic in the loop
 
