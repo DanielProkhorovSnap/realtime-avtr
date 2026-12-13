@@ -1,0 +1,13 @@
+*token*.txt
+.env*
+*.key
+*.log
+*.zip
+.venv/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+generated_images/
+artifacts/
+node_modules/
